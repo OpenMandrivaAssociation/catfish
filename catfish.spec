@@ -3,10 +3,10 @@
 Summary:	A handy file search tool
 Name:		catfish
 Version:	4.20.1
-Release:	3
+Release:	4
 Group:		File tools
 License:	GPLv2+
-Url:		https://twotoasts.de/index.php/catfish
+Url:		https://docs.xfce.org/apps/catfish/start
 Source0:	https://archive.xfce.org/src/apps/catfish/%{url_ver}/%{name}-%{version}.tar.bz2
 BuildArch:	noarch
 BuildRequires:	meson
