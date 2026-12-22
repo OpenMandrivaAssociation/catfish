@@ -2,8 +2,8 @@
 
 Summary:	A handy file search tool
 Name:		catfish
-Version:	4.20.1
-Release:	4
+Version:	4.20.2
+Release:	1
 Group:		File tools
 License:	GPLv2+
 Url:		https://docs.xfce.org/apps/catfish/start
